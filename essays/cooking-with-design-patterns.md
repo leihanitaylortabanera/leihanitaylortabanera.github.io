@@ -11,6 +11,10 @@ labels:
   - Typescript / Javascript
 ---
 
+<div class="text-center p-4">
+  <img width="500px" src="../img/design-patterns/design-patterns.webp">
+</div>
+
 Imagine yourself as an amateur cook in your own home. You're trying to cook a meal for your family, but without following a proper recipe, you just end up throwing ingredients together in a cramped kitchen until something works out. This process would be acceptable if you were making a meal for yourself; however, you are feeding your family, who are home for the holidays. Following this process leads to a disaster: you spend too much time mixing and trying different ingredients together to create a great-tasting meal. As a result, you're exhausted, and the meal presentation is below average in the eyes of your family (though the taste might end up being amazing to them).
 
 On the other hand, let's put ourselves into the shoes of a professional cook at a luxurious restaurant. The restaurant is bustling and busy, with many people coming in to eat and celebrate with their families for the holidays. As you observe the employees in the kitchen (which has an open window where you can see them cooking), you notice that they all follow a steady process: orders are being printed, pans are sizzling, and yet nobody is bumping into each other or yelling for basic directions. Everyone knows what they are doing, and they are all doing it efficiently and in an orderly fashion.
